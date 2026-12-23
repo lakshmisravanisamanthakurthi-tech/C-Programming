@@ -2,11 +2,37 @@
 #include <stdio.h>
 int main()
 {
-  int a,b,c,sum,avg;
+  int a,b,c,sum
+  float avg;
   printf("Enter the values of a,b and c:");
   scanf("%d %d %d"&a,&b,&c);
   sum=a+b+c;
-  avg=sum/3;
-  printf("The Sum=%d and The Average=%d",sum,avg);
+  avg=sum/3.0;
+  printf("The Sum=%d and The Average=%.2f",sum,avg);
   return 0;
+}
+
+//1.2 Coversion of Farenheit to Celsius and vice versa
+#include <stdio.h>
+int main()
+{
+  int choice;
+  printf("1.Conversion from farenheit to Celsius\t2.Conversion from Celsius to Farenheit");
+  printf("Enter the choice");
+  scanf("%d",&choice);
+  if(choice==1){
+       float f,c;
+       printf("Enter the value of farenheit temperature");
+       scanf("%f",&f);
+       c=5(f-32)/9;
+       printf("The Celsius Value of %fF is %f",f,c);
+   }    
+   if(choice==2){
+       float f,c;
+       printf("Enter the value of celsius temperature");
+       scanf("%f",&c);
+       f=9*c/(5*(f-32));
+       printf("The Farenheit Value of %fC is %f",c,f);
+   }    
+   return 0;
 }
