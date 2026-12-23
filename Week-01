@@ -24,7 +24,7 @@ int main()
        float f,c;
        printf("Enter the value of farenheit temperature");
        scanf("%f",&f);
-       c=5(f-32)/9;
+       c=5*(f-32)/9;
        printf("The Celsius Value of %fF is %f",f,c);
    }    
    if(choice==2){
